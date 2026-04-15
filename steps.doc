@@ -1,0 +1,54 @@
+Complete Git & GitHub Guide for Data Science Portfolio
+1. Create GitHub Repository
+Step 1: Go to https://github.com and login.
+Step 2: Click on '+' icon → New Repository.
+Step 3: Enter repository name: DataScience-Portfolio.
+Step 4: Select Public.
+Step 5: Click 'Create Repository'.
+2. Clone Repository in VS Code
+Open VS Code → Open Terminal and run:
+git clone https://github.com/your-username/DataScience-Portfolio.git
+cd DataScience-Portfolio
+3. Create Folder Structure
+Organize your repository like below:
+DataScience-Portfolio/
+■■■ Python/
+■■■ Statistics/
+■■■ Machine_Learning/
+■■■ Deep_Learning/
+■■■ GenAI/
+■■■ Projects/
+■■■ README.md
+4. Create Branches for Each Module
+Create branches to manage each topic separately:
+git branch python
+git branch ml
+git branch statistics
+git branch genai
+Switch to a branch:
+git checkout python
+5. Add Your Code
+Copy your files into respective folders (example: Python basics into Python folder).
+6. Commit and Push Code
+Run the following commands:
+git add .
+git commit -m "Added Python basics"
+git push origin python
+7. Repeat for Other Branches
+Switch branch and repeat:
+git checkout ml
+git add .
+git commit -m "Added ML models"
+git push origin ml
+8. Merge Branch to Main
+After completing work, merge to main branch:
+git checkout main
+git merge python
+git push origin main
+9. Best Practices
+- Keep folders clean - Add README in each folder - Write clear commit messages - Push regularly -
+Add mini projects
+10. Resume Usage
+Add GitHub link in resume. Mention key projects and technologies.
+Final Goal
+Build a strong portfolio that shows Python, ML, and GenAI skills clearly.
