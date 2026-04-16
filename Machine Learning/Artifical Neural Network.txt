@@ -274,7 +274,8 @@ print(model.score(X_test, y_test))
 
 # 🎯 Final Interview Answer (Must Remember)
 
- “ANN is a machine learning model inspired by the human brain. It consists of layers of neurons where each neuron computes a weighted sum of inputs, adds bias, and applies an activation function. The model learns by adjusting weights using backpropagation to minimize loss and improve prediction accuracy.”
+ “ANN is a machine learning model inspired by the human brain. It consists of layers of neurons where each neuron computes a weighted sum of inputs, adds bias, and applies an activation function. 
+ The model learns by adjusting weights using backpropagation to minimize loss and improve prediction accuracy.”
 
 
 # 🔥 Golden Rule
