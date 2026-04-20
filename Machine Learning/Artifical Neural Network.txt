@@ -1,4 +1,5 @@
-
+Day--1
+# Artificial Neural Network (ANN) - Ultimate Guide for Interviews
 #####  Neuron
 
 A neuron is a basic unit that receives input, processes it, and produces output.
@@ -513,4 +514,92 @@ It converts outputs into probabilities for multi-class classification.
 👉 Always answer like this:
 
 “Input → Weighted sum → Bias → Activation → Output → Loss → Backpropagation → Update weights”
+
+
+Day --2
+
+ANN are family of the computaional model inpired by brain's working, designed to recognize patterns and process information . 
+They are ussally made up interconnected nodes with weights and biases and non linear activation function.
+The deep the architectue of ANN ussallyit is able to learner complexer rpresentaion of dATA.
+
+Pros of Neural Networks:
+
+1. Universal Function approximator
+2. Automatic feature selector
+3. Can learn complex patterns
+4. State of the art performance in many tasks
+of domains eg computer vision, NLP, speech recognition ,audio , ocr,etc
+
+Cons of Neural Networks:
+1.Data Intensive ..100x data compared to traditional ML models
+2. Compute intensive , might require GPU/TPU for training TO IN real time.
+3. It can overfit easily, need to be careful
+4. Black box architectue nature , hard to interpret and explain decisions
+
+
+## overfitting:
+Overfitting is when a model learns the training data too well, including noise and outliers, which leads to poor performance on new, unseen data. 
+It happens when the model is too complex relative to the amount of training data.
+
+
+To prevent overfitting, we can use techniques like:
+1. Regularization (L1, L2)
+
+
+why many places ANN is not used?(1986)
+1.Lack of big data
+2.Lack of compution 
+
+2005--->CUDA (GPU for training ANN)--Game
+2007(microsoft and standford)
+2010-2012---> Neural network(fb,amazon,google,microsoft,Nvidia)
+Reallistically build large and deeper neural networks.
+2012---> Theanos
+2015--> Tensorflow(google)
+2017--> Pytorch(facebook)
+LLM resolution happen they started use more Pytorch framework for training large language models.
+
+Framework: It will provide you with pre-built functions and tools to build, train, and deploy neural networks efficiently.
+
+Pytorch -----> ANN (ANN- CONVET--AUTOCODE--LSTM-TRONSFORMER--DIFUSSION MODEL)
+
+GPU (Graphical procesing Unit)--Nvidia --CUDA codes
+       L4 CORD (24gb vram)--7412 cuda cores
+
+CPU (Central Processing Unit) -- general purpose processor for all tasks       
+
+cpu---16 cores
+gpu---7412 cores(200 faster than cpu)
+
+kaggle(gpu for free) -- google colab (free gpu) -- local gpu (expensive)
+
+
+Pytorch is a popular deep learning framework developed by Facebook. It provides dynamic computation graphs, making it easier to build and train neural networks.
+
+Tensor is a multi-dimensional array used to represent data in neural networks. It can be thought of as a generalization of matrices to higher dimensions.
+tensor rank0 ---> scalar
+tensor rank1 ---> vector
+tensor rank2 ---> matrix
+
+why we need to convert list to tensor?
+1. Tensors are optimized for performance and can be processed on GPUs, which significantly speeds up
+training and inference.
+2. Tensors provide a consistent and efficient way to represent data in neural networks, allowing for easier manipulation and computation.
+
+
+CUDA library: c++ library developed by Nvidia to enable GPU acceleration for deep learning tasks. It provides APIs for parallel computing and allows developers to write code that can run on Nvidia GPUs, significantly improving the performance of neural network training and inference.
+
+
+dropout layer: A regularization technique used to prevent overfitting in neural networks. During training, dropout randomly sets a fraction of the input units to zero at each update, which helps to prevent the model from relying too heavily on any one feature and encourages it to learn more robust representations.
+
+
+
+
+
+
+
+
+
+
+
 
