@@ -593,10 +593,22 @@ CUDA library: c++ library developed by Nvidia to enable GPU acceleration for dee
 dropout layer: A regularization technique used to prevent overfitting in neural networks. During training, dropout randomly sets a fraction of the input units to zero at each update, which helps to prevent the model from relying too heavily on any one feature and encourages it to learn more robust representations.
 
 
+20/06/2024
+
+Auto driving cars use a combination of sensors, cameras, and machine learning algorithms to navigate and make decisions on the road.
+They rely on deep learning models, such as convolutional neural networks (CNNs) for image recognition and recurrent neural networks (RNNs) for sequence prediction, to process data from their environment and make real-time decisions for safe driving.
 
 
+inpuut---X1(F),X2(B),X3(L),X4(R)
+Output----Y1(Steering wheel -1(left) , 0(staight)  +1(right)),Y2(Speed control 0--no acceleration, 1--full accelerate, -1--breaking)
+
+X1  |X2   |X3   |X4  |Y1  |Y2
+Ran |ran  |ran  |ran |ran | 
 
 
+Optimization: 
+optimizers: optimizers are algorithms which adjust neural network parameters in order to 
+to succesfully optimize loss function.
 
 
 

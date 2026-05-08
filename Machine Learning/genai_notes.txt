@@ -1,0 +1,60 @@
+Generative AI:
+
+Pre_requiste for Gen AI
+1.python
+2.Probability
+3.Stats
+4.Baisc of ML
+5.Deep Learning
+6.Pytorch
+
+Coursework which we will follow in Gen AI Course
+1.NLP basics
+2.RNN,LSTMs,Autocoders
+3.Embeddings(Word2Vec,Glove,Doc2 Vec)
+4.Attention Mechanism
+5.Self attention(Transformer)
+6.GPT-2,BERT models,LLama
+7.GPT-2,Claude,Gemini&Open source LLM models
+8.APIs , Prompt Engineering,Fine tuning.
+9.Use cases, Projects
+10.RAGs
+11.Diffusion Models,Flux models
+12.Hugging face, Openrouter,Groq
+13.Agentic AI(intro , orchestrate,Frameqworks)
+14.Projects(3-4 Projects)
+
+80-100(hours)
+
+Data:Data is raw facts or infomation that can be collected and processed.
+Importance of data:
+
+Prediction---regression and classification(ML--DL)
+
+How we can create data--randomly,data augmentaion
+
+
+What Gen AI: Gen AI is a type of AI technology that creates the content -text,video,audio,image by learning patterns from the existing data.
+
+Interpolation:Interpolation is the mathematical method of estimating the values that fall within the known data points.
+It feels like filling in the missing vlaues.
+
+Extrapolation:is the process of estimating unkown values that lies outside the range of exsisting data.
+it uses esxisting trends to predict future events given the established patterns continued.
+
+Sequential data: Data in a sequence where the order matters over time or position
+
+eg: stock dta,text data,sales data,audio data, weather data, gold price
+
+Structured Data:tabular format---employee table--
+
+Unstructured data: Text---Row1: We will win Row2: Now i am going to home Row3:i am eating pizza.
+
+
+NLP basics (preprocessing--cleaning dta--NLTK library)
+Embeddings(y-gram,bag of words,TFIDF)
+Similarity()
+
+
+Hacker rank--practice
+
